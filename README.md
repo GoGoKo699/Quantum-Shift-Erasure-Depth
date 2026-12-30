@@ -12,6 +12,14 @@ Three consecutive surviving outputs after a lost site can be filled by three suc
 - [Learning guide and 30 milestones](learning/README.md) · [Bibliography and comparisons](references/README.md) · [Reader map](llms.txt)
 - Run `python3 verification/check.py` from the repository root. [Requirements and expected output](verification/README.md)
 
+## A noisy shift without visible flags
+
+With independent replacement by I/2 at rate 3/4, depth at fixed half-diamond error in (0,1) is asymptotic to ln(n)/ln(7).
+
+The moving cut bounds transfer through a clean interval and a reverse SWAP sequence implements short runs. See also [Chiral-Index-Under-Noise](https://github.com/GoGoKo699/Chiral-Index-Under-Noise). The noisy Pauli transfer identifies a Bell statistic for the averaged channel and separates exact index recovery from simulation cost.
+
+[Result and argument](science/hidden-replacements.md) · [Reproducible checks](verification/check_hidden_replacements.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

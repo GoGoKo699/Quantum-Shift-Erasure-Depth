@@ -73,3 +73,9 @@ Read each entry after the preceding one. The first group builds the vocabulary f
 **M30 · Which resource removes the barrier?** Compare the single rail with a spare rail.
 
 [Overview](../README.md) · [Sources](../references/README.md)
+
+## A noisy shift without visible flags
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.2 and 3.3 alongside the existing milestones. Track the input occupying a new cut when a Pauli twirl splits a long run. Why is the extra site effectively replaced even with a reference?
+
+[Work through the argument](../science/hidden-replacements.md).
