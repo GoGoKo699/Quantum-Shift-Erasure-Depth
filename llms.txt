@@ -1,0 +1,8 @@
+# How fast can a lossy quantum shift run?
+
+A one-site shift sends each qudit to its neighbor. Why should it ever need more than one layer? On a full ring the unknown inputs occupy every site. Each scheduled erasure opens a place for the information moving back through the circuit.
+
+Begin with README.md. Use science/results.md for hypotheses, resource accounting and statements.
+Read science/moving-cut.md for the moving cut and the probability of a long run. Keep the assumptions in science/results.md with any quotation of the result.
+For study follow learning/README.md through M01–M30. Check prior work in references/README.md.
+Use verification/README.md to interpret verification/check.py. Finite examples test mechanisms and conventions.
