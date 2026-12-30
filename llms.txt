@@ -6,3 +6,6 @@ Begin with README.md. Use science/results.md for hypotheses, resource accounting
 Read science/moving-cut.md for the moving cut and the probability of a long run. Keep the assumptions in science/results.md with any quotation of the result.
 For study follow learning/README.md through M01–M30. Check prior work in references/README.md.
 Use verification/README.md to interpret verification/check.py. Finite examples test mechanisms and conventions.
+
+A noisy shift without visible flags — science/hidden-replacements.md
+With independent replacement by I/2 at rate 3/4, depth at fixed half-diamond error in (0,1) is asymptotic to ln(n)/ln(7).
