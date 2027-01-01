@@ -6,6 +6,14 @@ For independent loss probability p strictly between zero and one, the minimum de
 
 Three consecutive surviving outputs after a lost site can be filled by three successive SWAPs, starting at the far end. A reference test shows why two layers cannot reliably do this on many separated stretches, even with arbitrary two-site gates.
 
+## What happens inside the depth window?
+
+For flagged shifts the optimal half-diamond error is 1 − exp[−(1−q⁻²)np(1−p)^(d+1)] + o(1) throughout the bounded crossover window.
+
+[Read the argument](science/critical-window.md) · [Check the example](verification/check_critical_window.py)
+
+Run `python3 verification/check_critical_window.py` from the repository root.
+
 ## Read and reproduce
 
 - [Model and theorem](science/results.md) · [The moving cut and the probability of a long run](science/moving-cut.md)
