@@ -9,3 +9,6 @@ Use verification/README.md to interpret verification/check.py. Finite examples t
 
 A noisy shift without visible flags — science/hidden-replacements.md
 With independent replacement by I/2 at rate 3/4, depth at fixed half-diamond error in (0,1) is asymptotic to ln(n)/ln(7).
+
+For flagged shifts the optimal half-diamond error is 1 − exp[−(1−q⁻²)np(1−p)^(d+1)] + o(1) throughout the bounded crossover window.
+https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/main/science/critical-window.md
